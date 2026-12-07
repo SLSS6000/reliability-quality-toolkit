@@ -1,0 +1,16 @@
+{
+  "aging": {
+    "nominal_mhz": 26.0,
+    "tol_ppm": 30,
+    "time_points_h": [0, 500, 1000]
+  },
+  "capability_limits": {
+    "ok": 1.33,
+    "excellent": 1.67
+  },
+  "grr": {
+    "accept_pct": 10,
+    "conditional_pct": 30,
+    "min_ndc": 5
+  }
+}
